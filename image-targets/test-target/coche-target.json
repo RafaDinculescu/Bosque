@@ -1,0 +1,23 @@
+{
+  "imagePath": "image-targets/coche-target_luminance.png",
+  "metadata": null,
+  "name": "coche-target",
+  "type": "PLANAR",
+  "properties": {
+    "left": 0,
+    "top": 240,
+    "width": 1080,
+    "height": 1440,
+    "isRotated": true,
+    "originalWidth": 1080,
+    "originalHeight": 1920
+  },
+  "resources": {
+    "originalImage": "coche-target_original.png",
+    "croppedImage": "coche-target_cropped.png",
+    "thumbnailImage": "coche-target_thumbnail.png",
+    "luminanceImage": "coche-target_luminance.png"
+  },
+  "created": 1774866909378,
+  "updated": 1774866909378
+}
